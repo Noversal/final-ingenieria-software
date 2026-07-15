@@ -13,6 +13,14 @@
 
 ---
 
+## 🛠️ Tecnologías
+
+*   **Frontend:** HTML5, CSS vanilla y JavaScript (interacciones y manipulación del DOM).
+*   **Backend:** Node.js con Express para la API REST.
+*   **Base de Datos:** SQLite3 (base de datos local en archivo).
+
+---
+
 ## 🚀 Cómo Levantar el Proyecto
 
 Sigue estos sencillos pasos para iniciar la aplicación localmente:
